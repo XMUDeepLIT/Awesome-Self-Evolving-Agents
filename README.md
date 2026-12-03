@@ -509,6 +509,7 @@ Benchmarks that evaluate whether agents can turn capability goals, interaction e
 | SciBench | Scientific Reasoning | Text | College Science, Calculation | [💻 GitHub](https://github.com/mandyyyyii/scibench) | [[Paper]](https://arxiv.org/abs/2307.10635) |
 | ChemBench | Scientific Reasoning | Text | Chemistry, Autonomous Labs | [💻 GitHub](https://github.com/lamalab-org/chembench) | [[Paper]](https://arxiv.org/abs/2404.01475) |
 | SciQA | Scientific Reasoning | Text | Scientific QA, Knowledge Graph | [🤗 HF](https://huggingface.co/datasets/orkg/SciQA) | [[Paper]](https://www.nature.com/articles/s41598-023-33607-z) |
+| SciΠvot | Scientific Reasoning | Text | Research Judgment, Expert Corrections | [💻 GitHub](https://github.com/AutoResearch-Factory/SciPIvot) | [[Paper]](https://arxiv.org/abs/2610.21082) |
 
 ### Mathematical Reasoning
 | Name | Domain | Modality | Feature | Link | Paper |
