@@ -297,6 +297,7 @@ Agentic Self-Evolving represents a paradigm shift in AI development, enabling sy
 - (ICLR'26) Gepa: Reflective prompt evolution can outperform reinforcement learning [[Paper]](https://arxiv.org/abs/2507.19457)
 - (ICLR'26) Agentic context engineering: Evolving contexts for self-improving language models [[Paper]](https://arxiv.org/abs/2510.04618)
 - (ECCV'26) AnchorGUI: Asymmetric Memory for Dual-Scale Learning in GUI Navigation [[Paper]](https://arxiv.org/abs/2609.15457)
+- (ICML'26) ALSO: Adversarial Online Strategy Optimization for Social Agents [[Paper]](https://arxiv.org/abs/2605.15768)
 
 
 #### Lifelong Experience Evolution 🔥
