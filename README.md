@@ -317,6 +317,7 @@ Agentic Self-Evolving represents a paradigm shift in AI development, enabling sy
 - (ICLR'26) Memgen: Weaving generative latent memory for self-evolving agents [[Paper]](https://arxiv.org/abs/2509.24704)
 - (arxiv'25) Latentevolve: Self-evolving test-time scaling in latent space [[Paper]](https://arxiv.org/abs/2509.24771)
 - (arxiv'26) RetroAgent: From Solving to Evolving via Retrospective Dual Intrinsic Feedback [[Paper]](https://arxiv.org/abs/2603.08561)
+- (arxiv'26) Learned Behavior as Ambient Authority: Confining Cross-Context Disclosure Drift in Self-Evolving LLM Agents [[Paper]](https://arxiv.org/abs/2612.07857) [[Code]](https://github.com/yagobski/learned-behavior-ambient-authority)
 
 
 
