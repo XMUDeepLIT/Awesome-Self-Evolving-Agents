@@ -396,6 +396,7 @@ Agentic Self-Evolving represents a paradigm shift in AI development, enabling sy
 - (arxiv'24) Autoflow: Automated workflow generation for large language model agents [[Paper]](https://arxiv.org/abs/2407.12821)
 - (ICLR'25) Aflow: Automating agentic workflow generation [[Paper]](https://arxiv.org/abs/2410.10762)
 - (ICLR'25) Automated design of agentic systems [[Paper]](https://arxiv.org/abs/2408.08435)
+- (arXiv'26) Recursive self-improvement of AI research agents [[Paper]](https://arxiv.org/abs/2609.26457)
 - (ICML'25) MAS-GPT: Training LLMs to build LLM-based multi-agent systems [[Paper]](https://arxiv.org/abs/2503.03686)
 - (arXiv'26) AutoRef: Harness Optimization for Agentic Multi-Reference Image Generation [[Paper]](https://github.com/KuOnoda/AutoRef)
 - (arXiv'26) PluginRSI: Recursive Improvement of Agent Harnesses with Reusable Plugins [[Paper]](https://arxiv.org/abs/2609.32423) [[Code]](https://github.com/syr-cn/PluginRSI)
