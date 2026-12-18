@@ -301,6 +301,7 @@ Agentic Self-Evolving represents a paradigm shift in AI development, enabling sy
 
 
 #### Lifelong Experience Evolution 🔥
+- (Zenodo'26) Tested, Empty, Built Anyway: Stale Notes and Verification Instructions in LLM Agents [[Paper]](https://doi.org/10.5281/zenodo.25143782) [[Code]](https://github.com/krapcys1-maker/stale-notes-llm-agents)
 - (arxiv'26) From a Prompt to Repertoires: Evolving Functional REpertoires Enable LLM Continual Learning [[Paper]](https://arxiv.org/abs/2610.11373)
 - (arxiv'25) Xolver: Multi-Agent Reasoning with Holistic Experience Learning Just Like an Olympiad Team [[Paper]](https://arxiv.org/abs/2506.14234)
 - (arxiv'25) Agentevolver: Towards efficient self-evolving agent system [[Paper]](https://arxiv.org/abs/2511.10395)
